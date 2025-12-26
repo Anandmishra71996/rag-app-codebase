@@ -1,0 +1,44 @@
+{
+  "name": "ai-codebase-rag",
+  "version": "1.0.0",
+  "description": "RAG application for codebase question answering with GitHub URL support",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "ingest:local": "tsx src/index.ts ingest --local",
+    "ingest:github": "tsx src/index.ts ingest --github",
+    "ask": "tsx src/index.ts ask"
+  },
+  "keywords": [
+    "rag",
+    "ai",
+    "codebase",
+    "embeddings",
+    "chromadb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "@octokit/rest": "^20.0.2",
+    "@types/inquirer": "^9.0.9",
+    "axios": "^1.6.2",
+    "chromadb": "^3.1.8",
+    "commander": "^11.1.0",
+    "dotenv": "^17.2.3",
+    "ignore": "^5.3.0",
+    "inquirer": "^13.1.0",
+    "openai": "^6.15.0",
+    "ora": "^8.0.1",
+    "parse-github-url": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@types/parse-github-url": "^1.0.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  }
+}
